@@ -1,10 +1,10 @@
 {
-  "capture_utc": "2026-12-01T16:57:42.895Z",
-  "capture_version": "20261201T165742895Z",
-  "html_bytes": 657010,
-  "html_sha256": "85762ddf5e199fd8299501db58e28da73dc4377c242032bc296d3734ce956c21",
+  "capture_utc": "2026-12-02T22:19:45.096Z",
+  "capture_version": "20261202T221945096Z",
+  "html_bytes": 654879,
+  "html_sha256": "3ed973f606a7ab403e03eac7176e518584b22aaeae18faced796fed45cfbbf1e",
   "index_version": 5,
-  "public_payload_sha256": "03545da94769a1ad849259236168d6d0ea2e65c838945ef973c14d62fc5f3fe6",
+  "public_payload_sha256": "aa456682fa2af8e41085a3796eb9b6bf26bd1974adc29e64e115d4c47620ca98",
   "schema_version": 1,
   "selected_count": 66
 }
