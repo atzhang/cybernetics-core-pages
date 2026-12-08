@@ -1,13 +1,6 @@
 {
   "cohorts": {
     "main": {
-      "anchor": {
-        "base_slug": "gpt-6-1-sol",
-        "cell_id": "openai/gpt-6-1-sol/2026-09-29/high",
-        "creator": "OpenAI",
-        "effort": "high",
-        "release_date": "2026-09-29"
-      },
       "cells": [
         {
           "aa_model_id": "f314eade-2232-44bf-a3ab-9b326bc67de6",
@@ -16,173 +9,22 @@
           "cell_id": "anthropic/claude-opus-5-5/2026-09-22/high",
           "creator": "Anthropic",
           "effort": "high",
-          "mean_usd_per_response": 0.088170712047,
-          "raw_index": 2.810349466,
+          "mean_usd_per_response": 0.082979151896,
           "release_date": "2026-09-22",
-          "responses": 3420,
-          "roots": 42,
-          "utc_dates": 21,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "2f3c4dc9-a450-4303-8697-0237257cf08f",
-          "assumption_code": "none",
-          "base_slug": "claude-opus-5-5",
-          "cell_id": "anthropic/claude-opus-5-5/2026-09-22/max",
-          "creator": "Anthropic",
-          "effort": "max",
-          "mean_usd_per_response": 0.139576079474,
-          "raw_index": 4.448841926,
-          "release_date": "2026-09-22",
-          "responses": 13753,
-          "roots": 21,
-          "utc_dates": 27,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "ea9e0da6-169f-43c6-92f5-730a10d6ff8d",
-          "assumption_code": "none",
-          "base_slug": "claude-opus-5-5",
-          "cell_id": "anthropic/claude-opus-5-5/2026-09-22/medium",
-          "creator": "Anthropic",
-          "effort": "medium",
-          "mean_usd_per_response": 0.112132279766,
-          "raw_index": 3.57409944,
-          "release_date": "2026-09-22",
-          "responses": 8703,
-          "roots": 99,
-          "utc_dates": 22,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "df5bf99d-d228-4715-b41b-19ca86118777",
-          "assumption_code": "none",
-          "base_slug": "claude-opus-5-5",
-          "cell_id": "anthropic/claude-opus-5-5/2026-09-22/xhigh",
-          "creator": "Anthropic",
-          "effort": "xhigh",
-          "mean_usd_per_response": 0.111009937524,
-          "raw_index": 3.538325952,
-          "release_date": "2026-09-22",
-          "responses": 2116,
-          "roots": 12,
+          "responses": 3929,
+          "roots": 33,
           "utc_dates": 11,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "042e8a37-fcd0-40f4-8f41-99215fb68eda",
-          "assumption_code": "none",
-          "base_slug": "claude-sonnet-5-5",
-          "cell_id": "anthropic/claude-sonnet-5-5/2026-09-28/medium",
-          "creator": "Anthropic",
-          "effort": "medium",
-          "mean_usd_per_response": 0.08040563,
-          "raw_index": 2.562845576,
-          "release_date": "2026-09-28",
-          "responses": 340,
-          "roots": 21,
-          "utc_dates": 21,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "3b84fee3-b70a-41bc-819e-5fbdef9a0042",
-          "assumption_code": "none",
-          "base_slug": "gpt-6-1-sol",
-          "cell_id": "openai/gpt-6-1-sol/2026-09-29/high",
-          "creator": "OpenAI",
-          "effort": "high",
-          "mean_usd_per_response": 0.031373575817,
-          "raw_index": 1.0,
-          "release_date": "2026-09-29",
-          "responses": 7989,
-          "roots": 50,
-          "utc_dates": 21,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "e76e0fe5-93ca-4272-9359-2eb1740467d1",
-          "assumption_code": "none",
-          "base_slug": "gpt-6-1-sol",
-          "cell_id": "openai/gpt-6-1-sol/2026-09-29/low",
-          "creator": "OpenAI",
-          "effort": "low",
-          "mean_usd_per_response": 0.031715109138,
-          "raw_index": 1.010886018,
-          "release_date": "2026-09-29",
-          "responses": 383,
-          "roots": 22,
-          "utc_dates": 14,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "b25ac058-1e33-4c31-bbc9-a20c3ad0717a",
-          "assumption_code": "none",
-          "base_slug": "gpt-6-1-sol",
-          "cell_id": "openai/gpt-6-1-sol/2026-09-29/max",
-          "creator": "OpenAI",
-          "effort": "max",
-          "mean_usd_per_response": 0.040436003207,
-          "raw_index": 1.288855419,
-          "release_date": "2026-09-29",
-          "responses": 873,
-          "roots": 35,
-          "utc_dates": 11,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "a2e51d62-ea4e-4f15-8be0-be9dc1fb489d",
-          "assumption_code": "none",
-          "base_slug": "gpt-6-1-sol",
-          "cell_id": "openai/gpt-6-1-sol/2026-09-29/medium",
-          "creator": "OpenAI",
-          "effort": "medium",
-          "mean_usd_per_response": 0.026325361108,
-          "raw_index": 0.839093422,
-          "release_date": "2026-09-29",
-          "responses": 3682,
-          "roots": 36,
-          "utc_dates": 16,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "092a3b0e-c5c8-45dc-bf1b-53673c8ff352",
-          "assumption_code": "none",
-          "base_slug": "gpt-6-1-sol",
-          "cell_id": "openai/gpt-6-1-sol/2026-09-29/xhigh",
-          "creator": "OpenAI",
-          "effort": "xhigh",
-          "mean_usd_per_response": 0.036118363053,
-          "raw_index": 1.151235143,
-          "release_date": "2026-09-29",
-          "responses": 11151,
-          "roots": 54,
-          "utc_dates": 22,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "ea3e1f50-f62d-41d2-849a-9af0413e4d37",
-          "assumption_code": "none",
-          "base_slug": "gpt-6-1-terra",
-          "cell_id": "openai/gpt-6-1-terra/2026-10-26/high",
-          "creator": "OpenAI",
-          "effort": "high",
-          "mean_usd_per_response": 0.021233593478,
-          "raw_index": 0.676798641,
-          "release_date": "2026-10-26",
-          "responses": 736,
-          "roots": 8,
-          "utc_dates": 16,
           "valuation_basis": "historical_api_equivalent"
         }
       ],
       "coverage": {
-        "included_cells": 11,
+        "included_cells": 1,
         "pricing_basis_counts": {
           "deepseek_reference_schedule": 0,
-          "historical_api_equivalent": 53146
+          "historical_api_equivalent": 3929
         },
-        "responses": 53146,
-        "roots": 375,
+        "responses": 3929,
+        "roots": 33,
         "scenario_counts": {
           "deepseek_tier_absent": 0,
           "deepseek_tier_auto": 0,
@@ -190,20 +32,12 @@
           "deepseek_tier_standard": 0
         },
         "unsupported_identity_counts": {
-          "deepseek_checkpoint_identity_unresolved": 1
+          "deepseek_checkpoint_identity_unresolved": 0
         },
-        "utc_dates": 29
-      },
-      "status": "available"
+        "utc_dates": 11
+      }
     },
     "subagent": {
-      "anchor": {
-        "base_slug": "gpt-6-1-sol",
-        "cell_id": "openai/gpt-6-1-sol/2026-09-29/high",
-        "creator": "OpenAI",
-        "effort": "high",
-        "release_date": "2026-09-29"
-      },
       "cells": [
         {
           "aa_model_id": "ea9e0da6-169f-43c6-92f5-730a10d6ff8d",
@@ -212,12 +46,11 @@
           "cell_id": "anthropic/claude-opus-5-5/2026-09-22/medium",
           "creator": "Anthropic",
           "effort": "medium",
-          "mean_usd_per_response": 0.08638971796,
-          "raw_index": 2.325942888,
+          "mean_usd_per_response": 0.068525048561,
           "release_date": "2026-09-22",
-          "responses": 6136,
-          "roots": 61,
-          "utc_dates": 25,
+          "responses": 1981,
+          "roots": 23,
+          "utc_dates": 11,
           "valuation_basis": "historical_api_equivalent"
         },
         {
@@ -227,68 +60,22 @@
           "cell_id": "anthropic/claude-sonnet-5-5/2026-09-28/high",
           "creator": "Anthropic",
           "effort": "high",
-          "mean_usd_per_response": 0.113913804241,
-          "raw_index": 3.066996965,
+          "mean_usd_per_response": 0.067600038666,
           "release_date": "2026-09-28",
-          "responses": 8065,
-          "roots": 30,
-          "utc_dates": 20,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "3b84fee3-b70a-41bc-819e-5fbdef9a0042",
-          "assumption_code": "none",
-          "base_slug": "gpt-6-1-sol",
-          "cell_id": "openai/gpt-6-1-sol/2026-09-29/high",
-          "creator": "OpenAI",
-          "effort": "high",
-          "mean_usd_per_response": 0.037141805336,
-          "raw_index": 1.0,
-          "release_date": "2026-09-29",
-          "responses": 4685,
-          "roots": 30,
-          "utc_dates": 14,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "b25ac058-1e33-4c31-bbc9-a20c3ad0717a",
-          "assumption_code": "none",
-          "base_slug": "gpt-6-1-sol",
-          "cell_id": "openai/gpt-6-1-sol/2026-09-29/max",
-          "creator": "OpenAI",
-          "effort": "max",
-          "mean_usd_per_response": 0.035550403306,
-          "raw_index": 0.957153347,
-          "release_date": "2026-09-29",
-          "responses": 484,
-          "roots": 32,
-          "utc_dates": 15,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "092a3b0e-c5c8-45dc-bf1b-53673c8ff352",
-          "assumption_code": "none",
-          "base_slug": "gpt-6-1-sol",
-          "cell_id": "openai/gpt-6-1-sol/2026-09-29/xhigh",
-          "creator": "OpenAI",
-          "effort": "xhigh",
-          "mean_usd_per_response": 0.042279418544,
-          "raw_index": 1.138324273,
-          "release_date": "2026-09-29",
-          "responses": 5317,
-          "roots": 29,
-          "utc_dates": 15,
+          "responses": 3807,
+          "roots": 10,
+          "utc_dates": 10,
           "valuation_basis": "historical_api_equivalent"
         }
       ],
       "coverage": {
-        "included_cells": 5,
+        "included_cells": 2,
         "pricing_basis_counts": {
           "deepseek_reference_schedule": 0,
-          "historical_api_equivalent": 24687
+          "historical_api_equivalent": 5788
         },
-        "responses": 24687,
-        "roots": 111,
+        "responses": 5788,
+        "roots": 23,
         "scenario_counts": {
           "deepseek_tier_absent": 0,
           "deepseek_tier_auto": 0,
@@ -296,25 +83,24 @@
           "deepseek_tier_standard": 0
         },
         "unsupported_identity_counts": {
-          "deepseek_checkpoint_identity_unresolved": 16566
+          "deepseek_checkpoint_identity_unresolved": 2103
         },
-        "utc_dates": 28
-      },
-      "status": "available"
+        "utc_dates": 12
+      }
     }
   },
-  "cutoff_utc": "2026-11-15T21:28:50.466000Z",
-  "dataset_id": "d541f9ad4c0b24ed98befe578bbee72a6c7e7d7ff8b3465cb3869131461f436e",
-  "method_version": "observed-response-cost-2",
-  "schema_version": 2,
+  "cutoff_utc": "2026-12-08T13:59:29.477000Z",
+  "dataset_id": "fb6678dc9e256d468b52293d803cd8ca31cdd4c5fd219cb0e09478113498ed91",
+  "method_version": "observed-response-cost-3",
+  "schema_version": 3,
   "thresholds": {
     "responses": 100,
     "roots": 8,
     "utc_dates": 8
   },
   "window": {
-    "cutoff_utc": "2026-11-15T21:28:50.466000Z",
+    "cutoff_utc": "2026-12-08T13:59:29.477000Z",
     "days": 30,
-    "start_utc": "2026-10-16T21:28:50.466000Z"
+    "start_utc": "2026-11-08T13:59:29.477000Z"
   }
 }
