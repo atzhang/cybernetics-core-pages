@@ -9,11 +9,11 @@
           "cell_id": "anthropic/claude-opus-5-5/2026-09-22/high",
           "creator": "Anthropic",
           "effort": "high",
-          "mean_usd_per_response": 0.082979151896,
+          "mean_usd_per_response": 0.081658762872,
           "release_date": "2026-09-22",
-          "responses": 3929,
-          "roots": 33,
-          "utc_dates": 11,
+          "responses": 3733,
+          "roots": 37,
+          "utc_dates": 13,
           "valuation_basis": "historical_api_equivalent"
         }
       ],
@@ -21,10 +21,10 @@
         "included_cells": 1,
         "pricing_basis_counts": {
           "deepseek_reference_schedule": 0,
-          "historical_api_equivalent": 3929
+          "historical_api_equivalent": 3733
         },
-        "responses": 3929,
-        "roots": 33,
+        "responses": 3733,
+        "roots": 37,
         "scenario_counts": {
           "deepseek_tier_absent": 0,
           "deepseek_tier_auto": 0,
@@ -34,7 +34,7 @@
         "unsupported_identity_counts": {
           "deepseek_checkpoint_identity_unresolved": 0
         },
-        "utc_dates": 11
+        "utc_dates": 13
       }
     },
     "subagent": {
@@ -46,10 +46,10 @@
           "cell_id": "anthropic/claude-opus-5-5/2026-09-22/medium",
           "creator": "Anthropic",
           "effort": "medium",
-          "mean_usd_per_response": 0.068525048561,
+          "mean_usd_per_response": 0.072624028419,
           "release_date": "2026-09-22",
-          "responses": 1981,
-          "roots": 23,
+          "responses": 1682,
+          "roots": 24,
           "utc_dates": 11,
           "valuation_basis": "historical_api_equivalent"
         },
@@ -60,11 +60,11 @@
           "cell_id": "anthropic/claude-sonnet-5-5/2026-09-28/high",
           "creator": "Anthropic",
           "effort": "high",
-          "mean_usd_per_response": 0.067600038666,
+          "mean_usd_per_response": 0.066994456376,
           "release_date": "2026-09-28",
-          "responses": 3807,
+          "responses": 2423,
           "roots": 10,
-          "utc_dates": 10,
+          "utc_dates": 9,
           "valuation_basis": "historical_api_equivalent"
         }
       ],
@@ -72,10 +72,10 @@
         "included_cells": 2,
         "pricing_basis_counts": {
           "deepseek_reference_schedule": 0,
-          "historical_api_equivalent": 5788
+          "historical_api_equivalent": 4105
         },
-        "responses": 5788,
-        "roots": 23,
+        "responses": 4105,
+        "roots": 25,
         "scenario_counts": {
           "deepseek_tier_absent": 0,
           "deepseek_tier_auto": 0,
@@ -85,12 +85,12 @@
         "unsupported_identity_counts": {
           "deepseek_checkpoint_identity_unresolved": 2103
         },
-        "utc_dates": 12
+        "utc_dates": 11
       }
     }
   },
-  "cutoff_utc": "2026-12-08T13:59:29.477000Z",
-  "dataset_id": "fb6678dc9e256d468b52293d803cd8ca31cdd4c5fd219cb0e09478113498ed91",
+  "cutoff_utc": "2026-12-13T03:15:26.259000Z",
+  "dataset_id": "0b88a1e210a745a2ed59ba86bc281a31dac4ded6a09fa5a8394ea90236b2275b",
   "method_version": "observed-response-cost-3",
   "schema_version": 3,
   "thresholds": {
@@ -99,8 +99,8 @@
     "utc_dates": 8
   },
   "window": {
-    "cutoff_utc": "2026-12-08T13:59:29.477000Z",
+    "cutoff_utc": "2026-12-13T03:15:26.259000Z",
     "days": 30,
-    "start_utc": "2026-11-08T13:59:29.477000Z"
+    "start_utc": "2026-11-13T03:15:26.259000Z"
   }
 }
