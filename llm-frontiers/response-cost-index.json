@@ -1,106 +1,97 @@
 {
-  "cohorts": {
-    "main": {
-      "cells": [
-        {
-          "aa_model_id": "f314eade-2232-44bf-a3ab-9b326bc67de6",
-          "assumption_code": "none",
-          "base_slug": "claude-opus-5-5",
-          "cell_id": "anthropic/claude-opus-5-5/2026-09-22/high",
-          "creator": "Anthropic",
-          "effort": "high",
-          "mean_usd_per_response": 0.081658762872,
-          "release_date": "2026-09-22",
-          "responses": 3733,
-          "roots": 37,
-          "utc_dates": 13,
-          "valuation_basis": "historical_api_equivalent"
-        }
-      ],
-      "coverage": {
-        "included_cells": 1,
-        "pricing_basis_counts": {
-          "deepseek_reference_schedule": 0,
-          "historical_api_equivalent": 3733
-        },
-        "responses": 3733,
-        "roots": 37,
-        "scenario_counts": {
-          "deepseek_tier_absent": 0,
-          "deepseek_tier_auto": 0,
-          "deepseek_tier_default": 0,
-          "deepseek_tier_standard": 0
-        },
-        "unsupported_identity_counts": {
-          "deepseek_checkpoint_identity_unresolved": 0
-        },
-        "utc_dates": 13
-      }
+  "cells": [
+    {
+      "aa_model_id": "f314eade-2232-44bf-a3ab-9b326bc67de6",
+      "assumption_code": "none",
+      "base_slug": "claude-opus-5-5",
+      "cell_id": "anthropic/claude-opus-5-5/2026-09-22/high",
+      "creator": "Anthropic",
+      "effort": "high",
+      "mean_plan_basis_usd_per_response": 0.086088341822,
+      "mean_usd_per_response": 0.086088341822,
+      "release_date": "2026-09-22",
+      "responses": 4139,
+      "roots": 33,
+      "utc_dates": 14,
+      "valuation_basis": "historical_api_equivalent"
     },
-    "subagent": {
-      "cells": [
-        {
-          "aa_model_id": "ea9e0da6-169f-43c6-92f5-730a10d6ff8d",
-          "assumption_code": "none",
-          "base_slug": "claude-opus-5-5",
-          "cell_id": "anthropic/claude-opus-5-5/2026-09-22/medium",
-          "creator": "Anthropic",
-          "effort": "medium",
-          "mean_usd_per_response": 0.072624028419,
-          "release_date": "2026-09-22",
-          "responses": 1682,
-          "roots": 24,
-          "utc_dates": 11,
-          "valuation_basis": "historical_api_equivalent"
-        },
-        {
-          "aa_model_id": "268525e2-f873-4178-bc07-e6a0ee1f002d",
-          "assumption_code": "none",
-          "base_slug": "claude-sonnet-5-5",
-          "cell_id": "anthropic/claude-sonnet-5-5/2026-09-28/high",
-          "creator": "Anthropic",
-          "effort": "high",
-          "mean_usd_per_response": 0.066994456376,
-          "release_date": "2026-09-28",
-          "responses": 2423,
-          "roots": 10,
-          "utc_dates": 9,
-          "valuation_basis": "historical_api_equivalent"
-        }
-      ],
-      "coverage": {
-        "included_cells": 2,
-        "pricing_basis_counts": {
-          "deepseek_reference_schedule": 0,
-          "historical_api_equivalent": 4105
-        },
-        "responses": 4105,
-        "roots": 25,
-        "scenario_counts": {
-          "deepseek_tier_absent": 0,
-          "deepseek_tier_auto": 0,
-          "deepseek_tier_default": 0,
-          "deepseek_tier_standard": 0
-        },
-        "unsupported_identity_counts": {
-          "deepseek_checkpoint_identity_unresolved": 2103
-        },
-        "utc_dates": 11
-      }
+    {
+      "aa_model_id": "ea9e0da6-169f-43c6-92f5-730a10d6ff8d",
+      "assumption_code": "none",
+      "base_slug": "claude-opus-5-5",
+      "cell_id": "anthropic/claude-opus-5-5/2026-09-22/medium",
+      "creator": "Anthropic",
+      "effort": "medium",
+      "mean_plan_basis_usd_per_response": 0.087733273409,
+      "mean_usd_per_response": 0.087733273409,
+      "release_date": "2026-09-22",
+      "responses": 2215,
+      "roots": 27,
+      "utc_dates": 10,
+      "valuation_basis": "historical_api_equivalent"
+    },
+    {
+      "aa_model_id": "268525e2-f873-4178-bc07-e6a0ee1f002d",
+      "assumption_code": "none",
+      "base_slug": "claude-sonnet-5-5",
+      "cell_id": "anthropic/claude-sonnet-5-5/2026-09-28/high",
+      "creator": "Anthropic",
+      "effort": "high",
+      "mean_plan_basis_usd_per_response": 0.050936045595,
+      "mean_usd_per_response": 0.050936045595,
+      "release_date": "2026-09-28",
+      "responses": 1680,
+      "roots": 8,
+      "utc_dates": 8,
+      "valuation_basis": "historical_api_equivalent"
+    },
+    {
+      "aa_model_id": "cd85e412-c43f-4535-bf8e-5ba113d97ca3",
+      "assumption_code": "none",
+      "base_slug": "gpt-6-2-sol",
+      "cell_id": "openai/gpt-6-2-sol/2026-11-17/high",
+      "creator": "OpenAI",
+      "effort": "high",
+      "mean_plan_basis_usd_per_response": 0.030259603694,
+      "mean_usd_per_response": 0.040289194405,
+      "release_date": "2026-11-17",
+      "responses": 2788,
+      "roots": 12,
+      "utc_dates": 10,
+      "valuation_basis": "historical_api_equivalent"
     }
+  ],
+  "coverage": {
+    "included_cells": 4,
+    "pricing_basis_counts": {
+      "deepseek_reference_schedule": 0,
+      "historical_api_equivalent": 10822
+    },
+    "responses": 10822,
+    "roots": 53,
+    "scenario_counts": {
+      "deepseek_tier_absent": 0,
+      "deepseek_tier_auto": 0,
+      "deepseek_tier_default": 0,
+      "deepseek_tier_standard": 0
+    },
+    "unsupported_identity_counts": {
+      "deepseek_checkpoint_identity_unresolved": 2103
+    },
+    "utc_dates": 14
   },
-  "cutoff_utc": "2026-12-13T03:15:26.259000Z",
-  "dataset_id": "0b88a1e210a745a2ed59ba86bc281a31dac4ded6a09fa5a8394ea90236b2275b",
-  "method_version": "observed-response-cost-3",
-  "schema_version": 3,
+  "cutoff_utc": "2026-12-15T21:01:46.832000Z",
+  "dataset_id": "5d0fe295dd7d72218009d7e1e1c6c1a6d6805e60eb3dc717d7665c6b2a74518b",
+  "method_version": "observed-response-cost-5",
+  "schema_version": 5,
   "thresholds": {
     "responses": 100,
     "roots": 8,
     "utc_dates": 8
   },
   "window": {
-    "cutoff_utc": "2026-12-13T03:15:26.259000Z",
+    "cutoff_utc": "2026-12-15T21:01:46.832000Z",
     "days": 30,
-    "start_utc": "2026-11-13T03:15:26.259000Z"
+    "start_utc": "2026-11-15T21:01:46.832000Z"
   }
 }
