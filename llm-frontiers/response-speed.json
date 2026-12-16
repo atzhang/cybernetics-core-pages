@@ -1,62 +1,66 @@
 {
-  "cohorts": {
-    "main": {
-      "cells": [
-        {
-          "aa_model_id": "f314eade-2232-44bf-a3ab-9b326bc67de6",
-          "base_slug": "claude-opus-5-5",
-          "cell_id": "anthropic/claude-opus-5-5/2026-09-22/high",
-          "creator": "Anthropic",
-          "effort": "high",
-          "median_output_tokens_per_second": 94.953360440086,
-          "release_date": "2026-09-22",
-          "responses": 3635,
-          "roots": 37,
-          "utc_dates": 13
-        }
-      ]
+  "cells": [
+    {
+      "aa_model_id": "f314eade-2232-44bf-a3ab-9b326bc67de6",
+      "base_slug": "claude-opus-5-5",
+      "cell_id": "anthropic/claude-opus-5-5/2026-09-22/high",
+      "creator": "Anthropic",
+      "effort": "high",
+      "median_output_tokens_per_second": 95.206538546499,
+      "release_date": "2026-09-22",
+      "responses": 4053,
+      "roots": 33,
+      "utc_dates": 14
     },
-    "subagent": {
-      "cells": [
-        {
-          "aa_model_id": "ea9e0da6-169f-43c6-92f5-730a10d6ff8d",
-          "base_slug": "claude-opus-5-5",
-          "cell_id": "anthropic/claude-opus-5-5/2026-09-22/medium",
-          "creator": "Anthropic",
-          "effort": "medium",
-          "median_output_tokens_per_second": 94.41663457836,
-          "release_date": "2026-09-22",
-          "responses": 1681,
-          "roots": 24,
-          "utc_dates": 11
-        },
-        {
-          "aa_model_id": "268525e2-f873-4178-bc07-e6a0ee1f002d",
-          "base_slug": "claude-sonnet-5-5",
-          "cell_id": "anthropic/claude-sonnet-5-5/2026-09-28/high",
-          "creator": "Anthropic",
-          "effort": "high",
-          "median_output_tokens_per_second": 114.780979152026,
-          "release_date": "2026-09-28",
-          "responses": 2407,
-          "roots": 10,
-          "utc_dates": 9
-        }
-      ]
+    {
+      "aa_model_id": "ea9e0da6-169f-43c6-92f5-730a10d6ff8d",
+      "base_slug": "claude-opus-5-5",
+      "cell_id": "anthropic/claude-opus-5-5/2026-09-22/medium",
+      "creator": "Anthropic",
+      "effort": "medium",
+      "median_output_tokens_per_second": 94.691873934553,
+      "release_date": "2026-09-22",
+      "responses": 2214,
+      "roots": 27,
+      "utc_dates": 10
+    },
+    {
+      "aa_model_id": "268525e2-f873-4178-bc07-e6a0ee1f002d",
+      "base_slug": "claude-sonnet-5-5",
+      "cell_id": "anthropic/claude-sonnet-5-5/2026-09-28/high",
+      "creator": "Anthropic",
+      "effort": "high",
+      "median_output_tokens_per_second": 116.42894388547,
+      "release_date": "2026-09-28",
+      "responses": 1664,
+      "roots": 8,
+      "utc_dates": 8
+    },
+    {
+      "aa_model_id": "cd85e412-c43f-4535-bf8e-5ba113d97ca3",
+      "base_slug": "gpt-6-2-sol",
+      "cell_id": "openai/gpt-6-2-sol/2026-11-17/high",
+      "creator": "OpenAI",
+      "effort": "high",
+      "median_output_tokens_per_second": 41.816590489157,
+      "release_date": "2026-11-17",
+      "responses": 2407,
+      "roots": 12,
+      "utc_dates": 10
     }
-  },
-  "cutoff_utc": "2026-12-13T03:15:26.259000Z",
-  "dataset_id": "9f0e13ec7aa7207b792d5738c7d578a036ab0614c9dd0346730f3868b09bbb3c",
-  "method_version": "observed-output-speed-1",
-  "schema_version": 1,
+  ],
+  "cutoff_utc": "2026-12-15T21:01:46.832000Z",
+  "dataset_id": "c7c59d14693c3814e5ea23580df1b2831a02fb01a371e3e72dc8c28a1aca938f",
+  "method_version": "observed-output-speed-2",
+  "schema_version": 2,
   "thresholds": {
     "responses": 100,
     "roots": 8,
     "utc_dates": 8
   },
   "window": {
-    "cutoff_utc": "2026-12-13T03:15:26.259000Z",
+    "cutoff_utc": "2026-12-15T21:01:46.832000Z",
     "days": 30,
-    "start_utc": "2026-11-13T03:15:26.259000Z"
+    "start_utc": "2026-11-15T21:01:46.832000Z"
   }
 }
