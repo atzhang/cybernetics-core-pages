@@ -6,11 +6,23 @@
       "cell_id": "anthropic/claude-opus-5-5/2026-09-22/high",
       "creator": "Anthropic",
       "effort": "high",
-      "median_output_tokens_per_second": 95.206538546499,
+      "median_output_tokens_per_second": 100.979707391233,
       "release_date": "2026-09-22",
-      "responses": 4053,
-      "roots": 33,
+      "responses": 5022,
+      "roots": 28,
       "utc_dates": 14
+    },
+    {
+      "aa_model_id": "2f3c4dc9-a450-4303-8697-0237257cf08f",
+      "base_slug": "claude-opus-5-5",
+      "cell_id": "anthropic/claude-opus-5-5/2026-09-22/max",
+      "creator": "Anthropic",
+      "effort": "max",
+      "median_output_tokens_per_second": 112.6157002114,
+      "release_date": "2026-09-22",
+      "responses": 2048,
+      "roots": 10,
+      "utc_dates": 9
     },
     {
       "aa_model_id": "ea9e0da6-169f-43c6-92f5-730a10d6ff8d",
@@ -18,23 +30,35 @@
       "cell_id": "anthropic/claude-opus-5-5/2026-09-22/medium",
       "creator": "Anthropic",
       "effort": "medium",
-      "median_output_tokens_per_second": 94.691873934553,
+      "median_output_tokens_per_second": 101.560732865867,
       "release_date": "2026-09-22",
-      "responses": 2214,
-      "roots": 27,
-      "utc_dates": 10
+      "responses": 2705,
+      "roots": 21,
+      "utc_dates": 8
     },
     {
-      "aa_model_id": "268525e2-f873-4178-bc07-e6a0ee1f002d",
-      "base_slug": "claude-sonnet-5-5",
-      "cell_id": "anthropic/claude-sonnet-5-5/2026-09-28/high",
+      "aa_model_id": "df5bf99d-d228-4715-b41b-19ca86118777",
+      "base_slug": "claude-opus-5-5",
+      "cell_id": "anthropic/claude-opus-5-5/2026-09-22/xhigh",
       "creator": "Anthropic",
-      "effort": "high",
-      "median_output_tokens_per_second": 116.42894388547,
-      "release_date": "2026-09-28",
-      "responses": 1664,
+      "effort": "xhigh",
+      "median_output_tokens_per_second": 103.939647946354,
+      "release_date": "2026-09-22",
+      "responses": 3037,
       "roots": 8,
-      "utc_dates": 8
+      "utc_dates": 11
+    },
+    {
+      "aa_model_id": "042e8a37-fcd0-40f4-8f41-99215fb68eda",
+      "base_slug": "claude-sonnet-5-5",
+      "cell_id": "anthropic/claude-sonnet-5-5/2026-09-28/medium",
+      "creator": "Anthropic",
+      "effort": "medium",
+      "median_output_tokens_per_second": 133.058470764618,
+      "release_date": "2026-09-28",
+      "responses": 107,
+      "roots": 14,
+      "utc_dates": 13
     },
     {
       "aa_model_id": "cd85e412-c43f-4535-bf8e-5ba113d97ca3",
@@ -42,25 +66,25 @@
       "cell_id": "openai/gpt-6-2-sol/2026-11-17/high",
       "creator": "OpenAI",
       "effort": "high",
-      "median_output_tokens_per_second": 41.816590489157,
+      "median_output_tokens_per_second": 42.712294043093,
       "release_date": "2026-11-17",
-      "responses": 2407,
-      "roots": 12,
+      "responses": 2267,
+      "roots": 11,
       "utc_dates": 10
     }
   ],
-  "cutoff_utc": "2026-12-15T21:01:46.832000Z",
-  "dataset_id": "c7c59d14693c3814e5ea23580df1b2831a02fb01a371e3e72dc8c28a1aca938f",
-  "method_version": "observed-output-speed-2",
-  "schema_version": 2,
+  "cutoff_utc": "2026-12-20T03:08:27.884000Z",
+  "dataset_id": "585d71f7d57b6fd4b0ce6739022dcade64bd1867272c81ffa0ad866ab50e8874",
+  "method_version": "observed-output-speed-3",
+  "schema_version": 3,
   "thresholds": {
     "responses": 100,
     "roots": 8,
     "utc_dates": 8
   },
   "window": {
-    "cutoff_utc": "2026-12-15T21:01:46.832000Z",
+    "cutoff_utc": "2026-12-20T03:08:27.884000Z",
     "days": 30,
-    "start_utc": "2026-11-15T21:01:46.832000Z"
+    "start_utc": "2026-11-20T03:08:27.884000Z"
   }
 }
