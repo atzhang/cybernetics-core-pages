@@ -1,78 +1,18 @@
 {
   "cells": [
     {
-      "aa_model_id": "f314eade-2232-44bf-a3ab-9b326bc67de6",
+      "aa_model_id": "af26fff4-8120-41be-a5f0-86aaea023f20",
       "assumption_code": "none",
-      "base_slug": "claude-opus-5-5",
-      "cell_id": "anthropic/claude-opus-5-5/2026-09-22/high",
+      "base_slug": "claude-haiku-5-5",
+      "cell_id": "anthropic/claude-haiku-5-5/2026-10-07/medium",
       "creator": "Anthropic",
-      "effort": "high",
-      "mean_plan_basis_usd_per_response": 0.098382272949,
-      "mean_usd_per_response": 0.098382272949,
-      "release_date": "2026-09-22",
-      "responses": 5083,
-      "roots": 28,
-      "utc_dates": 14,
-      "valuation_basis": "historical_api_equivalent"
-    },
-    {
-      "aa_model_id": "2f3c4dc9-a450-4303-8697-0237257cf08f",
-      "assumption_code": "none",
-      "base_slug": "claude-opus-5-5",
-      "cell_id": "anthropic/claude-opus-5-5/2026-09-22/max",
-      "creator": "Anthropic",
-      "effort": "max",
-      "mean_plan_basis_usd_per_response": 0.146388316569,
-      "mean_usd_per_response": 0.146388316569,
-      "release_date": "2026-09-22",
-      "responses": 2052,
+      "effort": "medium",
+      "mean_plan_basis_usd_per_response": 0.006164611953,
+      "mean_usd_per_response": 0.006164611953,
+      "release_date": "2026-10-07",
+      "responses": 128,
       "roots": 10,
-      "utc_dates": 9,
-      "valuation_basis": "historical_api_equivalent"
-    },
-    {
-      "aa_model_id": "ea9e0da6-169f-43c6-92f5-730a10d6ff8d",
-      "assumption_code": "none",
-      "base_slug": "claude-opus-5-5",
-      "cell_id": "anthropic/claude-opus-5-5/2026-09-22/medium",
-      "creator": "Anthropic",
-      "effort": "medium",
-      "mean_plan_basis_usd_per_response": 0.106305533161,
-      "mean_usd_per_response": 0.106305533161,
-      "release_date": "2026-09-22",
-      "responses": 2708,
-      "roots": 21,
-      "utc_dates": 8,
-      "valuation_basis": "historical_api_equivalent"
-    },
-    {
-      "aa_model_id": "df5bf99d-d228-4715-b41b-19ca86118777",
-      "assumption_code": "none",
-      "base_slug": "claude-opus-5-5",
-      "cell_id": "anthropic/claude-opus-5-5/2026-09-22/xhigh",
-      "creator": "Anthropic",
-      "effort": "xhigh",
-      "mean_plan_basis_usd_per_response": 0.12489510874,
-      "mean_usd_per_response": 0.12489510874,
-      "release_date": "2026-09-22",
-      "responses": 3055,
-      "roots": 8,
-      "utc_dates": 11,
-      "valuation_basis": "historical_api_equivalent"
-    },
-    {
-      "aa_model_id": "042e8a37-fcd0-40f4-8f41-99215fb68eda",
-      "assumption_code": "none",
-      "base_slug": "claude-sonnet-5-5",
-      "cell_id": "anthropic/claude-sonnet-5-5/2026-09-28/medium",
-      "creator": "Anthropic",
-      "effort": "medium",
-      "mean_plan_basis_usd_per_response": 0.048230404673,
-      "mean_usd_per_response": 0.048230404673,
-      "release_date": "2026-09-28",
-      "responses": 107,
-      "roots": 14,
-      "utc_dates": 13,
+      "utc_dates": 12,
       "valuation_basis": "historical_api_equivalent"
     },
     {
@@ -82,12 +22,27 @@
       "cell_id": "openai/gpt-6-2-sol/2026-11-17/high",
       "creator": "OpenAI",
       "effort": "high",
-      "mean_plan_basis_usd_per_response": 0.030678135144,
-      "mean_usd_per_response": 0.041682660488,
+      "mean_plan_basis_usd_per_response": 0.029962635387,
+      "mean_usd_per_response": 0.040100623649,
       "release_date": "2026-11-17",
-      "responses": 2541,
-      "roots": 11,
-      "utc_dates": 10,
+      "responses": 2905,
+      "roots": 12,
+      "utc_dates": 12,
+      "valuation_basis": "historical_api_equivalent"
+    },
+    {
+      "aa_model_id": "82b37079-56d9-4451-8a1a-22b0a921f4f8",
+      "assumption_code": "none",
+      "base_slug": "gpt-6-2-sol",
+      "cell_id": "openai/gpt-6-2-sol/2026-11-17/medium",
+      "creator": "OpenAI",
+      "effort": "medium",
+      "mean_plan_basis_usd_per_response": 0.024434879992,
+      "mean_usd_per_response": 0.0289191283,
+      "release_date": "2026-11-17",
+      "responses": 4848,
+      "roots": 9,
+      "utc_dates": 8,
       "valuation_basis": "historical_api_equivalent"
     },
     {
@@ -104,16 +59,61 @@
       "roots": 8,
       "utc_dates": 10,
       "valuation_basis": "historical_api_equivalent"
+    },
+    {
+      "aa_model_id": "76111b32-7646-4ecc-8b47-441b4cac4103",
+      "assumption_code": "none",
+      "base_slug": "gpt-6-3-astra",
+      "cell_id": "openai/gpt-6-3-astra/2026-12-11/high",
+      "creator": "OpenAI",
+      "effort": "high",
+      "mean_plan_basis_usd_per_response": 0.079464383497,
+      "mean_usd_per_response": 0.079464383497,
+      "release_date": "2026-12-11",
+      "responses": 9356,
+      "roots": 11,
+      "utc_dates": 16,
+      "valuation_basis": "historical_api_equivalent"
+    },
+    {
+      "aa_model_id": "8bab92b8-d8af-4816-acd1-0e8620b7612c",
+      "assumption_code": "none",
+      "base_slug": "gpt-6-3-astra",
+      "cell_id": "openai/gpt-6-3-astra/2026-12-11/medium",
+      "creator": "OpenAI",
+      "effort": "medium",
+      "mean_plan_basis_usd_per_response": 0.061817218362,
+      "mean_usd_per_response": 0.061817218362,
+      "release_date": "2026-12-11",
+      "responses": 23636,
+      "roots": 17,
+      "utc_dates": 14,
+      "valuation_basis": "historical_api_equivalent"
+    },
+    {
+      "aa_model_id": "259b56fc-e0f5-47e6-9021-6ee474af7520",
+      "assumption_code": "none",
+      "base_slug": "gpt-6-3-astra",
+      "cell_id": "openai/gpt-6-3-astra/2026-12-11/xhigh",
+      "creator": "OpenAI",
+      "effort": "xhigh",
+      "mean_plan_basis_usd_per_response": 0.082723745852,
+      "mean_usd_per_response": 0.082723745852,
+      "release_date": "2026-12-11",
+      "responses": 2929,
+      "roots": 10,
+      "utc_dates": 13,
+      "valuation_basis": "historical_api_equivalent"
     }
   ],
   "coverage": {
     "included_cells": 7,
     "pricing_basis_counts": {
       "deepseek_reference_schedule": 0,
-      "historical_api_equivalent": 26512
+      "historical_api_equivalent": 54768
     },
-    "responses": 26512,
-    "roots": 69,
+    "responses": 54768,
+    "roots": 38,
     "scenario_counts": {
       "deepseek_tier_absent": 0,
       "deepseek_tier_auto": 0,
@@ -123,10 +123,10 @@
     "unsupported_identity_counts": {
       "deepseek_checkpoint_identity_unresolved": 0
     },
-    "utc_dates": 14
+    "utc_dates": 21
   },
-  "cutoff_utc": "2026-12-20T03:08:27.884000Z",
-  "dataset_id": "6760b2d857aa3d31132bead12f73f4e55207272cad19b9514a4d35aee781bb92",
+  "cutoff_utc": "2026-12-27T10:03:35.883000Z",
+  "dataset_id": "2bbdaa1b7d4e23a18de57caf87d23860aadef51e93b04b11f074f89ff62d80a7",
   "method_version": "observed-response-cost-6",
   "schema_version": 6,
   "thresholds": {
@@ -135,8 +135,8 @@
     "utc_dates": 8
   },
   "window": {
-    "cutoff_utc": "2026-12-20T03:08:27.884000Z",
+    "cutoff_utc": "2026-12-27T10:03:35.883000Z",
     "days": 30,
-    "start_utc": "2026-11-20T03:08:27.884000Z"
+    "start_utc": "2026-11-27T10:03:35.883000Z"
   }
 }
